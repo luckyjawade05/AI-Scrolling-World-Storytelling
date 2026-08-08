@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Scrolling World Storytelling</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- GSAP Core & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div id="loading">Loading AI Story...</div>
+    
+    <div id="ai-status">AI Model: <span class="badge">GPT-4 Turbo Connected</span></div>
+
+    <section class="story-section panel" id="intro">
+        <div class="content">
+            <h1>The Digital Frontier</h1>
+            <p>Scroll down to initiate the neural narrative...</p>
+        </div>
+        <div class="background-visual"></div>
+    </section>
+
+    <section class="story-section panel" id="scene1">
+        <div class="content right">
+            <h2 id="ai-text-1">Generating Context...</h2>
+            <p>Our story adapts as you traverse the data streams.</p>
+        </div>
+        <div class="hologram-container">
+            <div class="hologram-cube"></div>
+        </div>
+    </section>
+
+    <section class="story-section panel" id="scene2">
+        <div class="content left">
+            <h2 id="ai-text-2">Analyzing Choices...</h2>
+            <p>The neural network shapes the world around you in real-time.</p>
+        </div>
+    </section>
+
+    <section class="story-section panel" id="conclusion">
+        <div class="content">
+            <h2 id="ai-text-3">Synthesis Complete</h2>
+            <p>The journey ends, but the data remains. Explore the repo to build your own.</p>
+            <a href="#" class="cta-button">View on GitHub</a>
+        </div>
+    </section>
+
+    <div class="progress-bar-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
